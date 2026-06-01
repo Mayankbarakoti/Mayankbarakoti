@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mayank 👋
 
-<!--
-**Mayankbarakoti/Mayankbarakoti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Developer
+📚 Learning DSA and Spring Boot
+🚀 Interested in Software Development
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- DSA
+- SQL
+- Git & GitHub
+- Spring Boot (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Goals
+- Solve 300+ DSA problems
+- Build Java projects
+- Contribute to Open Source
